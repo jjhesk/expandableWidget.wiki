@@ -10,20 +10,7 @@ Welcome to the expandableWidget wiki!
             ArrayList<DataBind> h = new ArrayList<DataBind>();
             h.add(new DataBind("sfsf6", "Sfs4e"));
             h.add(new DataBind("5s3fsf5", "2Sfs"));
-            h.add(new DataBind("grege", "2Sfs"));
-            h.add(new DataBind("42gw", "2Sfs"));
-            h.add(new DataBind("234regerg", "2Sfs"));
-            h.add(new DataBind("7s2ef3", "4Sfs9"));
-            h.add(new DataBind("dfg432243", "4Sfs9"));
-            h.add(new DataBind("sfsf6", "Sfs4e"));
-            h.add(new DataBind("5s3fsf5", "2Sfs"));
-            h.add(new DataBind("grege", "2Sfs"));
-            h.add(new DataBind("sfsf6", "Sfs4e"));
-            h.add(new DataBind("5s3fsf5", "2Sfs"));
-            h.add(new DataBind("grege", "2Sfs"));
-            h.add(new DataBind("sfsf6", "Sfs4e"));
-            h.add(new DataBind("5s3fsf5", "2Sfs"));
-            h.add(new DataBind("grege", "2Sfs"));
+            //adding as many as items you want
 
             CatelogViewBuilder cb = new CatelogViewBuilder();
             cb.enableFBSpring(true)
@@ -31,10 +18,12 @@ Welcome to the expandableWidget wiki!
                     .rndColor()
                     .setDataList(h)
                     .setWatcher(tw);
+
             CatelogView c = new CatelogView(this, cb);
             container.addView(c);
 
         }
+        //add back to the container of the watcher
         tw.addContainer(container);
 
     }
