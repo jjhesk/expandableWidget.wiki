@@ -30,19 +30,22 @@ Welcome to the expandableWidget wiki!
 
 ```
 ##advanced sample code
-
+=======
+```java
+/**
+BUILDING DEFAULT IMAGE BACKGROUND
+**/
+CatelogViewBuilder cb = new CatelogViewBuilder(this);
+cb.preset_src(IMAGE_URL, THE_HEIGHT_INT).rndColor().setImageTitle(TITLE_STRING).setDataList(bb);
+container.addView(cb.create());
+```
+##Fragment Implementations
+=======
 ```java
 /**
 BUILDING A CUSTOM FRAGMENT HEADER
 **/
 CatelogViewBuilder cb = new CatelogViewBuilder(this);
 cb.setHeaderFragment(YOUR_FRAGMENT_CLASS.class).setDataList(THE_LIST_DATA_BINDING).setFragmentHeight(RES_ID_OF_DIMENSION);
-container.addView(cb.create());
-
-/**
-BUILDING DEFAULT IMAGE BACKGROUND
-**/
-CatelogViewBuilder cb = new CatelogViewBuilder(this);
-cb.preset_src(IMAGE_URL, THE_HEIGHT_INT).rndColor().setImageTitle(TITLE_STRING).setDataList(bb);
 container.addView(cb.create());
 ```
